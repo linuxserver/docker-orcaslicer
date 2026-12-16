@@ -182,7 +182,7 @@ fastrand                          2.5.0                                         
 file                              1:5.46-5                                                 deb                          
 filetime                          0.2.29                                                   rust-crate                   
 findutils                         4.10.0-3                                                 deb                          
-firefox                           162.0~build1                                             deb                          
+firefox                           162.0.1~build1                                           deb                          
 firmware-amd-graphics             20250410-2                                               deb                          
 firmware-linux-nonfree            20250410-2                                               deb                          
 firmware-misc-nonfree             20250410-2                                               deb                          
