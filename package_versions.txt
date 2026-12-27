@@ -1309,7 +1309,7 @@ stable_deref_trait                1.2.1                                         
 strip-ansi-escapes                0.2.1                                                    rust-crate                   
 strsim                            0.11.1                                                   rust-crate                   
 subtle                            2.6.1                                                    rust-crate                   
-sudo                              1.9.16p2-3+deb13u5                                       deb                          
+sudo                              1.9.16p2-3+deb13u9                                       deb                          
 syn                               2.0.118                                                  rust-crate                   
 syn                               3.0.6                                                    rust-crate                   
 sync_wrapper                      1.0.2                                                    rust-crate                   
